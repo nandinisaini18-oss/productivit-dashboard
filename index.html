@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>productivity dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section class="main">
+            <div class="header">
+                <div class="date">
+                    <h3>20 December 2025</h3>
+                    <h1>Saturday , 1:00 pm</h1>
+                <h2>Bhopal (MP)</h2></div>
+                <div class="weather">
+                    <h2>20°C</h2>
+                    <h3>light rain</h3>
+                    <h4 id="pre">Precipitation: 10%</h4>
+                    <h4 id="hum">Humidity: 45%</h4>
+                    <h4 id="win">Wind: 5 km/h</h4>
+                </div>
+
+            </div>
+            <section class="allElems">
+            <div class="Todo elem" id="0">
+                <img src="https://i.pinimg.com/736x/7c/96/6a/7c966a88806d7051f8ff4943671293a2.jpg" alt="">
+                <h1>Todo planner</h1>
+            </div>
+            <div class="Daily planner elem" id="1" >
+                <img src="https://i.pinimg.com/1200x/57/12/4e/57124e4b924fc6da43ba5554858734bd.jpg" alt="">
+                <h1>Daily planner</h1>
+            </div>
+            <div class="Pomodoro elem" id="2">
+                <img src="https://i.pinimg.com/736x/97/f0/d1/97f0d1f6934739214973f08784e133cd.jpg" alt="">
+                <h1>Pomodoro</h1>
+            </div>
+            <div class="Motivation elem" id="3">
+                <img src="https://i.pinimg.com/736x/64/27/83/642783899632725aa845cb28b3e6cbf9.jpg" alt="">
+                <h1>Motivation</h1>
+            </div>
+            <div class="Daily goals elem" id="4">
+                <img src="https://i.pinimg.com/1200x/3c/b4/52/3cb452895b25043e3ea47bc157a72e92.jpg" alt="">
+                <h1>Daily goals</h1>
+            </div>
+        </section>
+        </section>
+        <section class="fullElems todo-page" >
+            <h2>My Personalized task List</h2>
+            <button class="back" id="0">Back</button>
+            <div class="container">
+                <div class="addtask">
+                    <form><input type="text" placeholder="enter yor tasks">
+                    <textarea placeholder="enter details" name="" id="" cols="30" rows="10"></textarea>
+                    <div class="check">
+                    <input type="checkbox" id="check">
+                    <label for="check">Mark As Important!!</label>
+                    </div>
+                    <button>Add task</button></form>
+                </div>
+                <div class="alltask">
+                </div>
+            </div>
+        </section>
+        <section class="fullElems daily-tasks-page" >
+            <h2>Plan Your Day To make It More Productive</h2>
+            <button class="back "id="1">Back</button>
+            <div class="plans">
+            </div>
+        </section>
+        <section class="fullElems pomodorompage" >
+            <h2>Study With me!!</h2>
+            <button class="back" id="2">Back</button>
+            <div class="pomo">
+                <h1>25:00</h1>
+                <button class="start">Start</button>
+                <button class="pause">Pause</button>
+                <button class="stop">Reset</button>
+            </div>
+        </section>
+        <section class="fullElems motivational-page" >
+            <h2>Motivational quotes</h2>
+             <button class="back" id="3">Back</button>
+             <div class="motivation">
+                <div class="motivation-wrapper">
+                    <div class="banner"><h3>Quote Of The Day</h3></div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Obcaecati, hic.</p>
+                </div>
+                
+             </div>
+        </section>
+        <section class="fullElems daily-goals page" >
+            <h2>daily goals</h2>
+             <button class="back" id="4">Back</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

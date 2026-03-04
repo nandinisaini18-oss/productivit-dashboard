@@ -1,0 +1,371 @@
+:root{
+    --pri: #867070;
+    --sec : #D5B4B4;
+    --tri : #E4D0D0;
+    --for : #F5EBEB;
+}
+@font-face {
+    font-family: aeonik;
+    src: url(./fonnts.com-Aeonik-Regular.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: var(--sec);
+}
+section.allElems{
+    height: 50%;
+    width: 100%;
+    background-color: var(--sec);
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    padding: 30px;
+    position: absolute;
+    top: 50%;
+}
+.elem{
+    height: 300px;
+    width: 250px;
+    background-color: var(--for);
+    position: relative;
+    border-radius: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    
+}
+.elem:active{
+    scale: 0.95;
+}
+
+.elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    
+}
+.elem h1{
+    font-family: aeonik;
+    position: absolute;
+    bottom: 0%;
+    left: 25%;
+    font-size: 25px;
+    color: black;
+    font-weight: 200;
+}
+section.fullElems{
+    height: 100%;
+    width: 100%;
+    background-color: var(--sec);
+    display: none;
+    position: absolute;
+}
+button.back{
+    font-size: 20px;
+    background-color: #867070;
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    border: none;
+    border-radius: 10px;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+button.back:active{
+    scale: 0.9;
+}
+.todo-page h2{
+    font-size: 40px;
+    padding: 20px;
+}
+.todo-page .container{
+    height: 80%;
+    width: 100%;
+    background-color: var(--sec);
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+.todo-page .container .addtask{
+    height: 100%;
+    width: 40%;
+    background-color: var(--pri);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.todo-page .container .addtask input{
+    background-color: #E4D0D0;
+    margin-top: 10px;
+    /* width: 100%; */
+    padding: 20px 10px;
+    border-radius: 5px;
+    border: none;
+    color: black;
+    outline-style: none;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.todo-page .container .addtask textarea{
+    background-color: #E4D0D0;
+    width: 100%;
+    padding: 20px 10px;
+    border-radius: 5px;
+    border: none;
+    color: black;
+    outline-style: none;
+    height: 300px;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.todo-page .container .addtask button{
+    width: 100%;
+    background-color: #E4D0D0;
+    font-size: 20px;
+    padding: 20px;
+    border-radius: 5px;
+    border: none;
+    color: black;
+    outline-style: none;
+    cursor: pointer;
+}
+.todo-page .container .addtask button:active{
+    scale: 0.97;
+}
+.todo-page .container .alltask{
+    padding: 20px;
+    height: 100%;
+    width: 60%;
+    background-color: var(--pri);
+    border-radius: 10px;
+}
+.todo-page .container .alltask .task h2{
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: capitalize;
+    border-radius: 5px;
+}
+.todo-page .container .alltask .task{
+    height: 70px;
+    width: 100%;
+    background-color: #E4D0D0;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    padding: 20px;
+}
+.todo-page .container .alltask .task button{
+    position: absolute;
+    right: 7%;
+    padding: 10px 20px;
+    background-color: green;
+    border-radius: 5px;
+    font-size:15px ;
+    color: white;
+    border: none;
+    outline-style: none;
+    cursor: pointer;
+    
+}
+.todo-page .container .alltask button:active{
+    scale: 0.97;
+}
+.todo-page .container .addtask .check{
+   padding: 5px 35px;
+   gap: 10px;
+   scale: 1.1;
+}
+.todo-page .container .addtask .check label:active{
+    scale: 0.9;
+}
+.todo-page .container .addtask #check{
+    cursor: pointer;
+}
+.todo-page .container .alltask .task span{
+    background-color: red;
+    font-size: 10px;
+    padding: 4px 8px;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+.task h2 span.true{
+    opacity: 1;
+}
+.task h2 span.false{
+    opacity: 0;
+}
+.daily-tasks-page h2{
+    padding: 40px;
+    font-size: 40px;
+}
+.daily-tasks-page .plans{
+    width: 100%;
+    background-color: var(--sec);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    
+}
+.daily-tasks-page .plan{
+    margin-left:20px ;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    height: 13%;
+    width: 35%;
+    background-color: var(--pri);
+    border-radius: 10px;
+}
+.daily-tasks-page .plan p{
+    padding-top: 10px;
+    font-size: 20px;
+    padding-left: 20px;
+}
+.daily-tasks-page .plan input{
+    font-size: 15px;
+    border-radius: 5px;
+    margin-top: 5px;
+    margin-left: 20px;
+    width: 90%;
+    height: 30px;
+    outline-style: none;
+    border: none;
+    background-color: #E4D0D0;
+    
+}
+
+.motivational-page h2{
+    padding: 40px;
+    font-size: 40px;
+}
+.motivational-page{
+    width: 100%;
+    position: relative;
+}
+.motivational-page .motivation::after{
+    content: '';
+    height: 400px;
+    width: 500px;
+    background-color: yellow;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    border-radius: 50px;
+    z-index: 8;
+    filter: blur(150px);
+
+}
+.motivational-page .motivation-wrapper{
+    height: 350px;
+    width: 450px;
+    background-color: beige;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    border-radius: 30px;
+    z-index: 10;
+    padding: 20px;
+    border: 4px solid var(--pri);
+}
+.motivational-page .motivation-wrapper .banner{
+    width: 100%;
+    height: 20%;
+    background-color: #E4D0D0;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.motivational-page .motivation-wrapper .banner h3{
+    font-size: 30px;
+}
+.motivational-page .motivation-wrapper p{
+    font-size: 30px;
+    padding: 30px;
+    font-weight: 500;
+}
+.pomodorompage{
+    position: relative;
+}
+.pomodorompage h2{
+    padding: 40px;
+    font-size: 40px;
+}
+.pomodorompage .pomo{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+.pomodorompage .pomo h1{
+    font-size: 150px;
+    text-align: center;
+}
+.pomodorompage .pomo button{
+    font-size: 20px;
+    background-color: var(--for);
+    border: none;
+    padding: 12px 30px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 2px black ;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all ease 0.1s;
+}
+.pomodorompage .pomo button:active{
+    scale: 0.9;
+}
+.main .header{
+    position: absolute;
+    height: 50%;
+    width: 97%;
+    margin: 20px 20px;
+    background-color: black;
+    background-image: url(https://i.pinimg.com/1200x/3a/3a/bd/3a3abd0edff4c511aa403f811b5f75b0.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.header{
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.header .date{
+    font-size: 40px;
+    text-shadow: 2px 2px white;
+   margin: 30px;
+}
+.header .weather{
+    
+    margin: 40px;
+    margin-top: 200px;
+    font-weight: 300;
+   
+}
+.date h2{
+    font-size: 40px;
+}
+.date h3{
+    margin: 10px;
+    font-size: 40px;
+}
+.weather h2{
+    font-size: 20px;
+}
+.weather h3{
+    font-size: 20px;
+}
